@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+scikit_learn
+sentence_transformers
+torch
+openpyxl
